@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daybook: camera review and incident reporting for community associations</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Daybook reviews recorded footage from the cameras a community association already owns and sends a board-designated reviewer a next-morning summary when there is something to look at. No license plate reading, no face recognition. A Bay Area pilot program.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F3F1EA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybook">
+<meta property="og:title" content="Daybook: camera review and incident reporting for community associations">
+<meta property="og:description" content="Runs on the cameras your association already owns. No license plate reading, no face recognition. A 14-day pilot program for Bay Area community associations.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23F3F1EA'/%3E%3Crect x='4' y='4' width='8' height='8' fill='none' stroke='%2314181B' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/landing.css">
+<noscript><style>.sink{position:static;visibility:visible;display:block;width:100%;height:320px;margin-top:16px;border:1px solid var(--rule-strong)}.sink-note{display:block}</style></noscript>
+<script src="assets/landing.js" defer></script>
+</head>
+<body>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 14 14"><path d="M2 7.5 5.5 11 12 3.5"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8"/></symbol>
+    <pattern id="clip-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="clip-hatch" x1="0" y1="0" x2="0" y2="8"/></pattern>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="wordmark" href="#top" aria-label="Daybook, top of page">Daybook</a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#report">Report</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#pilot">Pilot</a>
+    </nav>
+    <a class="btn" href="#request">Request a pilot <span aria-hidden="true">&rarr;</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 01 Hero -->
+<section class="hero" id="top" aria-labelledby="headline">
+  <div class="wrap">
+    <p class="label hero__label">Camera review and incident reporting / Bay Area pilot program</p>
+    <h1 id="headline"><span class="h1-line">You own the cameras.</span> <span class="h1-line">Make them work together.</span></h1>
+    <div class="hero__sub">
+      <p class="lead">Daybook reviews recorded footage from the cameras your association already paid for and sends your board&rsquo;s reviewer a summary the next morning, only when there is something to look at. It reads no license plates and recognizes no faces. Residents approve or decline every clip request.</p>
+      <div class="hero__cta">
+        <div class="hero__actions">
+          <a class="btn" href="#request">Request a pilot <span aria-hidden="true">&rarr;</span></a>
+          <a class="link" href="#report">See a sample report <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="small hero__status">Daybook is a pilot program from a new Bay Area company. The online demo uses a simulated community and simulated footage.</p>
+      </div>
+    </div>
+
+    <figure class="figure hero__figure">
+<svg class="map map-d" viewBox="0 0 1600 800" role="img" aria-labelledby="map-d-title map-d-desc">
+<title id="map-d-title">Sheet 01. Plan of Juniper Ridge, a fictional community of 84 homes.</title>
+<desc id="map-d-desc">A survey-style plan of a loop road with three courts and a gate road. Eight association cameras are marked with their fields of view; one, at the clubhouse, is not recording. Ten homes with a registered resident camera are hatched. One observed sequence is drawn: a vehicle enters at the gate at 2:07 AM, turns into Larkspur Ct at 2:08 AM, comes out at 2:16 AM, passes the loop north camera at 2:17 AM, stops at the curb by the Larkspur Ct entrance at 2:25 AM for four minutes, and exits at 2:31 AM. The link to the 2:25 AM sighting is weaker, 0.58. Illustrative.</desc>
+<defs><pattern id="hatch-d" width="6.5" height="6.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="m-hatch" x1="0" y1="0" x2="0" y2="6.5" stroke-width="1.2"/></pattern><clipPath id="hatch-d-clip"><rect x="20" y="20" width="1216" height="760"/></clipPath></defs>
+<g fill="none">
+<path class="m-tick" d="M20,6L6,6L6,20M1580,6L1594,6L1594,20M1580,794L1594,794L1594,780M20,794L6,794L6,780"/>
+<path class="m-frame" d="M20,20H1580V780H20ZM1236,20V780"/>
+<g clip-path="url(#hatch-d-clip)">
+<path class="m-bound" d="M496,194.1L496,26L630,26L630,194L780,194A156,156 0 0 1 926.4,296L1150,296L1150,322M1150,338L1150,383L1224,383L1224,517L935.8,517A156,156 0 0 1 780,666L654,666M626,666L500,666A156,156 0 0 1 344,507L56,507L56,373L344,373L344,350A156,156 0 0 1 496,194.1"/>
+<path class="m-lot" d="M500,200L554,200M572,200L780,200A150,150 0 0 1 930,350L930,350M930,358L930,441M930,459L930,510A150,150 0 0 1 780,660L654,660M626,660L500,660A150,150 0 0 1 350,510L350,449M350,431L350,350A150,150 0 0 1 500,200M350,379L62,379L62,501L350,501M930,389L1218,389L1218,511L930,511M502,200L502,32L624,32L624,200M500,330L780,330M480,350L480,510M500,530L745,530M870,350L930,350M500,260L500,200M613.6,260L613.6,200M655.2,260L655.2,200M696.8,260L696.8,200M738.4,260L738.4,200M780,260L780,200M500,600L500,660M542,600L542,660M584,600L584,660M696,600L696,660M738,600L738,660M780,600L780,660M410,350L350,350M410,390.5L350,390.5M410,510L350,510M870,358L930,358M870,399.5L930,399.5M870,510L930,510M422.1,305L370.1,275M455,272.1L425,220.1M843.6,286.4L886.1,243.9M857.9,555L909.9,585M825,587.9L855,639.9M455,587.9L425,639.9M422.1,555L370.1,585M500,280L500,330M540,280L540,330M580,280L580,330M620,280L620,330M660,280L660,330M700,280L700,330M740,280L740,330M780,280L780,330M500,580L500,530M549,580L549,530M598,580L598,530M647,580L647,530M696,580L696,530M745,580L745,530M430,350L480,350M430,390L480,390M430,430L480,430M430,470L480,470M430,510L480,510M152,431L152,379M185,431L185,379M218,431L218,379M251,431L251,379M284,431L284,379M317,431L317,379M152,449L152,501M185,449L185,501M218,449L218,501M251,449L251,501M284,449L284,501M317,449L317,501M963,441L963,389M996,441L996,389M1029,441L1029,389M1062,441L1062,389M1095,441L1095,389M963,459L963,511M996,459L996,511M1029,459L1029,511M1062,459L1062,511M1095,459L1095,511M1128,459L1128,511M554,106L502,106M554,137.3L502,137.3M554,168.7L502,168.7M572,106L624,106M572,137.3L624,137.3M572,168.7L624,168.7M110.7,450L62,478.1M110.7,430L62,401.9M1169.3,440L1218,411.9M1169.3,460L1218,488.1M553,66.7L533,32M573,66.7L593,32"/>
+<path class="m-bldg" d="M506.5,218.7L547.3,218.7L547.3,249.1L506.5,249.1ZM578.7,223.7L606.9,223.7L606.9,249L578.7,249ZM620.9,225.1L648.4,225.1L648.4,249.8L620.9,249.8ZM661.5,222L688.9,222L688.9,250.8L661.5,250.8ZM705.2,220L731.9,220L731.9,248.5L705.2,248.5ZM743.2,223.1L773.8,223.1L773.8,250.8L743.2,250.8ZM505.4,610.9L535.4,610.9L535.4,635.1L505.4,635.1ZM549.1,611.6L576.7,611.6L576.7,639.2L549.1,639.2ZM590.8,610.1L619.2,610.1L619.2,637.3L590.8,637.3ZM662.5,611.8L689.5,611.8L689.5,641.7L662.5,641.7ZM701.6,609.3L731.7,609.3L731.7,635.3L701.6,635.3ZM744.8,610.5L774.2,610.5L774.2,640.5L744.8,640.5ZM376.2,358.1L400.2,358.1L400.2,384.2L376.2,384.2ZM368.5,397.8L399.4,397.8L399.4,425.4L368.5,425.4ZM370.5,454.9L399.9,454.9L399.9,502.4L370.5,502.4ZM879.2,404.7L903.9,404.7L903.9,434.2L879.2,434.2ZM880.8,465.4L908.7,465.4L908.7,504.7L880.8,504.7ZM395.8,340.1L371.7,333.6L380.7,300L404.8,306.5ZM415.4,291.2L396.2,272L422,246.2L441.2,265.4ZM454.4,256.8L447.9,232.6L486.4,222.3L492.9,246.5ZM798.1,247.2L808.8,221.3L850.7,238.6L839.9,264.5ZM865.8,290.1L888.9,280.5L906.2,322.2L883,331.7ZM883,516.9L909.3,524L899,562.5L872.7,555.5ZM865.6,568.3L883.4,586L856,613.4L838.3,595.6ZM823,604L829.6,628.7L796.4,637.6L789.7,612.9ZM490.5,613.8L484.2,637.5L450,628.3L456.3,604.7ZM440.8,595.2L421.7,614.3L395.7,588.3L414.8,569.2ZM405.9,554.6L378.1,562.1L368.4,525.9L396.2,518.4ZM506.6,292.6L534.9,292.6L534.9,317.7L506.6,317.7ZM546.6,292L574.6,292L574.6,317.3L546.6,317.3ZM586.8,292.5L615,292.5L615,320.5L586.8,320.5ZM626.5,289.2L653.9,289.2L653.9,313.9L626.5,313.9ZM666.9,290L694.9,290L694.9,318L666.9,318ZM707.3,289.7L734,289.7L734,315.8L707.3,315.8ZM746.1,291.2L774.8,291.2L774.8,316.8L746.1,316.8ZM507.4,541.4L543,541.4L543,567.3L507.4,567.3ZM553.9,543.3L591.9,543.3L591.9,569.2L553.9,569.2ZM603,542.1L640.3,542.1L640.3,568.7L603,568.7ZM652.5,539.1L689,539.1L689,567.1L652.5,567.1ZM703.2,542.4L738.4,542.4L738.4,570.4L703.2,570.4ZM441.8,354.6L469.8,354.6L469.8,383.5L441.8,383.5ZM440.9,396.5L468.9,396.5L468.9,425.4L440.9,425.4ZM439.3,436.6L467.3,436.6L467.3,464.3L439.3,464.3ZM441.9,477.1L469.9,477.1L469.9,503.1L441.9,503.1ZM159.5,390.6L178.3,390.6L178.3,420.6L159.5,420.6ZM192.7,390.3L211.1,390.3L211.1,420.3L192.7,420.3ZM225.8,391.5L244.4,391.5L244.4,419.5L225.8,419.5ZM291.8,389.1L309.8,389.1L309.8,419.1L291.8,419.1ZM323.7,392.2L342.8,392.2L342.8,420.2L323.7,420.2ZM158.3,458.1L180,458.1L180,487.4L158.3,487.4ZM224.7,459L244.3,459L244.3,489L224.7,489ZM256.1,458.8L276.9,458.8L276.9,487.6L256.1,487.6ZM290.7,459.8L309,459.8L309,488.4L290.7,488.4ZM323.9,458.8L344.6,458.8L344.6,487.5L323.9,487.5ZM969.4,405.2L989.1,405.2L989.1,431.5L969.4,431.5ZM1003.2,399.2L1021.8,399.2L1021.8,429.2L1003.2,429.2ZM1036,405L1056.8,405L1056.8,430.2L1036,430.2ZM1101.1,398.2L1121.9,398.2L1121.9,428.1L1101.1,428.1ZM935.6,471.5L957.3,471.5L957.3,495.7L935.6,495.7ZM1035.2,468.6L1053.9,468.6L1053.9,494.2L1035.2,494.2ZM1067.9,470.5L1087.3,470.5L1087.3,497.6L1067.9,497.6ZM1102.4,470.7L1121.2,470.7L1121.2,500.7L1102.4,500.7ZM519.7,111.8L545,111.8L545,130.3L519.7,130.3ZM514.9,175.3L542.5,175.3L542.5,192.8L514.9,192.8ZM584.6,112.8L614.2,112.8L614.2,131.6L584.6,131.6ZM581.5,143.9L610.6,143.9L610.6,160.5L581.5,160.5ZM95.7,396.3L123.5,385L130.3,401.7L102.5,413ZM102.5,467L130.3,478.3L123.5,495L95.7,483.7ZM1187,432L1207,432L1207,468L1187,468ZM1156.5,395L1184.3,406.3L1177.5,423L1149.7,411.7ZM1149.7,488.3L1177.5,477L1184.3,493.7L1156.5,505ZM545,38L581,38L581,54L545,54ZM514,59L532,59L532,89L514,89ZM594,59L612,59L612,89L594,89Z"/>
+<path class="m-bldg m-reg" fill="url(#hatch-d)" d="M882,363.3L912.8,363.3L912.8,392.5L882,392.5ZM257.4,393.4L277.1,393.4L277.1,421.7L257.4,421.7ZM191.7,460.8L211.7,460.8L211.7,486.4L191.7,486.4ZM937,398.5L955.7,398.5L955.7,428.5L937,428.5ZM1067.5,402.6L1088.6,402.6L1088.6,429.5L1067.5,429.5ZM969,469.2L988.2,469.2L988.2,497.2L969,497.2ZM1002.1,469.8L1024,469.8L1024,494.8L1002.1,494.8ZM518.7,144.2L543.9,144.2L543.9,161.7L518.7,161.7ZM582.5,175.3L612.5,175.3L612.5,193.2L582.5,193.2ZM73,422L93,422L93,458L73,458Z"/>
+<path class="m-foot" d="M870,354L930,354L1000,350L1070,338L1150,330L1190,312L1226,288M1128,441L1128,334"/>
+<path class="m-centre" d="M20,729L1226,729"/>
+<path class="m-road" d="M20,716L618,716A8,8 0 0 0 626,708L626,608A8,8 0 0 0 618,600L500,600A90,90 0 0 1 410,510L410,457A8,8 0 0 0 402,449L145.9,449A20,20 0 1 1 145.9,431L402,431A8,8 0 0 0 410,423L410,350A90,90 0 0 1 500,260L546,260A8,8 0 0 0 554,252L554,101.9A20,20 0 1 1 572,101.9L572,252A8,8 0 0 0 580,260L780,260A90,90 0 0 1 870,350L870,433A8,8 0 0 0 878,441L1134.1,441A20,20 0 1 1 1134.1,459L878,459A8,8 0 0 0 870,467L870,510A90,90 0 0 1 780,600L662,600A8,8 0 0 0 654,608L654,708A8,8 0 0 0 662,716L1226,716M500,280L780,280A70,70 0 0 1 850,350L850,414L808,414L808,430L850,430L850,510A70,70 0 0 1 780,580L500,580A70,70 0 0 1 430,510L430,350A70,70 0 0 1 500,280ZM20,742L1226,742"/>
+<path class="m-road" d="M638,640L642,640L642,700L638,700ZM626,684L638,684M642,684L654,684M719,396L798,396L798,450L719,450ZM638,404L695,404L695,444L638,444ZM785,549L805,549L805,559L785,559ZM814,430L814,444M824,430L824,444M834,430L834,444M844,430L844,444"/>
+<path class="m-ink" d="M1150,323L1150,337"/>
+<path class="m-fov" d="M656,702L669,737.7A38,38 0 0 1 637,734.9ZM624,634L662.6,680A60,60 0 0 1 619.8,693.9ZM432,440L360,483.3A84,84 0 0 1 360,396.7ZM719,258L602.1,285A120,120 0 0 1 607,215ZM684,602L770.6,552A100,100 0 0 1 782.5,619.4ZM823,534L809.3,571.6A40,40 0 0 1 783,532.6ZM1086,324L1149.1,304.7A66,66 0 0 1 1143.7,356Z"/>
+<path class="m-fov m-off" d="M800,446L840.5,416.6A50,50 0 0 1 840.5,475.4Z"/>
+<path class="m-seq" d="M762,723L653,723A8,8 0 0 1 645,715L645,593A8,8 0 0 0 637,585L500,585A75,75 0 0 1 425,510L425,443A8,8 0 0 0 417,435L392,435M378,445L417,445A8,8 0 0 0 425,437L425,350A75,75 0 0 1 500,275L650,275M415,429L415,510A85,85 0 0 0 500,595L627,595A8,8 0 0 1 635,603L635,715A8,8 0 0 1 627,723L536,723M727,717.5L720,723L727,728.5M583,717.5L576,723L583,728.5"/>
+<path class="m-seq m-gap" d="M392,435L138.9,435A12,12 0 1 0 138.9,445L378,445M650,275A5,5 0 0 0 650,265L500,265A85,85 0 0 0 415,350L415,429"/>
+<rect class="m-sight" x="641" y="702" width="8" height="8"/>
+<rect class="m-sight" x="388" y="431" width="8" height="8"/>
+<rect class="m-sight" x="374" y="441" width="8" height="8"/>
+<rect class="m-sight" x="646" y="271" width="8" height="8"/>
+<rect class="m-sight" x="411" y="425" width="8" height="8"/>
+<rect class="m-sight" x="631" y="650" width="8" height="8"/>
+<rect class="m-cam" x="650" y="696" width="12" height="12"/>
+<rect class="m-cam" x="618" y="628" width="12" height="12"/>
+<rect class="m-cam" x="426" y="434" width="12" height="12"/>
+<rect class="m-cam" x="713" y="252" width="12" height="12"/>
+<rect class="m-cam" x="678" y="596" width="12" height="12"/>
+<rect class="m-cam" x="817" y="528" width="12" height="12"/>
+<rect class="m-cam" x="1080" y="318" width="12" height="12"/>
+<rect class="m-cam" x="794" y="440" width="12" height="12"/>
+<path class="m-cam" d="M791,455L809,437"/>
+</g>
+<path class="m-leader" d="M663,702L694,702M619,640L611,686L604,686M404,452L344,555L336,555M719,251L726,145L733,145M439,290L252,251L244,251"/>
+</g>
+<text class="m-t m-halo" x="684" y="623" text-anchor="middle">C-05</text>
+<text class="m-t m-halo" x="823" y="523" text-anchor="middle">C-06</text>
+<text class="m-t m-halo" x="1086" y="313" text-anchor="middle">C-07</text>
+<text class="m-t m-halo" x="800" y="467" text-anchor="middle">C-08</text>
+<path id="jl-d" fill="none" d="M780,594A84,84 0 0 0 864,510"/>
+<text class="m-t m-xs m-s"><textPath href="#jl-d" startOffset="50%" text-anchor="middle">JUNIPER LOOP</textPath></text>
+<text class="m-t m-xs m-s" x="60" y="733.5">ALDER RD</text>
+<text class="m-t m-s" x="62" y="366">LARKSPUR CT</text>
+<text class="m-t m-xs m-s" x="968" y="454.5">SORREL CT</text>
+<text class="m-t m-xs m-s" x="567.5" y="176" text-anchor="middle" transform="rotate(-90 567.5 176)">MANZANITA CT</text>
+<text class="m-t m-xs" x="758.5" y="427" text-anchor="middle">CLUBHOUSE</text>
+<text class="m-t m-xs" x="666.5" y="428" text-anchor="middle">POOL</text>
+<text class="m-t m-xs m-wide" x="506" y="492">COMMON AREA</text>
+<text class="m-t m-xs m-s" x="1160" y="334">GATE</text>
+<text class="m-t m-xs m-s" x="1222" y="276" text-anchor="end">TO TRAIL</text>
+<text class="m-t m-c" x="700" y="707" xml:space="preserve">C-01  2:07 AM  VEHICLE ENTERS</text>
+<text class="m-t m-c" x="600" y="691" text-anchor="end" xml:space="preserve">C-02  2:31 AM  VEHICLE EXITS, 0.84</text>
+<text class="m-t m-c" x="64" y="560" xml:space="preserve">C-03  LARKSPUR CT ENTRANCE</text>
+<text class="m-t m-c" x="64" y="580" xml:space="preserve">2:08 AM  TURNS IN, 0.86</text>
+<text class="m-t m-c" x="64" y="600" xml:space="preserve">2:16 AM  COMES OUT, 0.82</text>
+<text class="m-t m-c" x="64" y="620" xml:space="preserve">2:25 AM  STOPS 4 MIN AT CURB</text>
+<text class="m-t m-c" x="738" y="130" xml:space="preserve">C-04  LOOP NORTH</text>
+<text class="m-t m-c" x="738" y="150" xml:space="preserve">2:17 AM  HEADING EAST, 0.90</text>
+<text class="m-t m-c" x="64" y="236">WEAKER LINK, 0.58</text>
+<text class="m-t m-c" x="64" y="256">NOT ON ANY CAMERA</text>
+<text class="m-t m-c" x="64" y="276">FOR 7 MIN 46 S</text>
+<g fill="none">
+<path class="m-ink" d="M1272,112V44M1264,62L1272,44L1280,62"/>
+<path class="m-ink" d="M1330,104H1490M1330,97V111M1410,100V108M1490,97V111"/>
+<path class="m-frame" d="M1254,160H1564 M1254,408H1564"/>
+<rect class="m-cam" x="1260" y="174" width="12" height="12"/>
+<path class="m-fov" d="M1256,202L1284,193A30,30 0 0 1 1284,211Z"/>
+<rect class="m-cam" x="1260" y="218" width="12" height="12"/><path class="m-cam" d="M1257,233L1275,215"/>
+<rect class="m-bldg" fill="url(#hatch-d)" x="1254" y="238" width="26" height="16"/>
+<rect class="m-bldg" x="1254" y="282" width="26" height="16"/>
+<path class="m-seq" d="M1254,312H1284"/><rect class="m-sight" x="1265" y="308" width="8" height="8"/>
+<path class="m-seq m-gap" d="M1254,334H1284"/>
+<path class="m-bound" d="M1254,356H1284"/>
+<path class="m-frame" d="M1254,612H1564V764H1254ZM1254,646H1564M1254,696H1564M1254,740H1564"/>
+</g>
+<text class="m-t m-c" x="1272" y="132" text-anchor="middle">N</text>
+<text class="m-t" x="1330" y="128" text-anchor="middle">0</text>
+<text class="m-t" x="1410" y="128" text-anchor="middle">100</text>
+<text class="m-t" x="1490" y="128" text-anchor="middle">200 FT</text>
+<text class="m-t m-c" x="1254" y="152">LEGEND</text>
+<text class="m-t" x="1298" y="184">ASSOCIATION CAMERA</text>
+<text class="m-t" x="1298" y="206">FIELD OF VIEW</text>
+<text class="m-t" x="1298" y="228">CAMERA NOT RECORDING</text>
+<text class="m-t" x="1298" y="250">HOME, REGISTERED CAMERA</text>
+<text class="m-t" x="1298" y="272">CLIPS BY REQUEST ONLY</text>
+<text class="m-t" x="1298" y="294">HOME, NO CAMERA REGISTERED</text>
+<text class="m-t" x="1298" y="316">OBSERVED SEQUENCE, SIGHTING</text>
+<text class="m-t" x="1298" y="338">GAP, NOT ON ANY CAMERA</text>
+<text class="m-t" x="1298" y="360">ASSOCIATION BOUNDARY</text>
+<text class="m-t m-c" x="1254" y="400">CAMERA SCHEDULE</text>
+<text class="m-t m-c" x="1254" y="432">C-01</text>
+<text class="m-t" x="1306" y="432">GATE IN</text>
+<text class="m-t" x="1564" y="432" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="454">C-02</text>
+<text class="m-t" x="1306" y="454">GATE OUT</text>
+<text class="m-t" x="1564" y="454" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="476">C-03</text>
+<text class="m-t" x="1306" y="476">LARKSPUR CT ENTR.</text>
+<text class="m-t" x="1564" y="476" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="498">C-04</text>
+<text class="m-t" x="1306" y="498">LOOP NORTH</text>
+<text class="m-t" x="1564" y="498" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="520">C-05</text>
+<text class="m-t" x="1306" y="520">LOOP SOUTH</text>
+<text class="m-t" x="1564" y="520" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="542">C-06</text>
+<text class="m-t" x="1306" y="542">MAILBOXES</text>
+<text class="m-t" x="1564" y="542" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="564">C-07</text>
+<text class="m-t" x="1306" y="564">PATH ENTRANCE</text>
+<text class="m-t" x="1564" y="564" text-anchor="end">REC</text>
+<text class="m-t m-c" x="1254" y="586">C-08</text>
+<text class="m-t" x="1306" y="586">CLUBHOUSE</text>
+<text class="m-t m-c" x="1564" y="586" text-anchor="end">NOT REC</text>
+<text class="m-t m-c m-wide" x="1264" y="635">DAYBOOK</text>
+<text class="m-t" x="1554" y="635" text-anchor="end">SHEET 01</text>
+<text class="m-t m-c" x="1264" y="667">COVERAGE AND ONE</text>
+<text class="m-t m-c" x="1264" y="686">OBSERVED SEQUENCE</text>
+<text class="m-t m-xs2" x="1264" y="714">JUNIPER RIDGE, SAMPLE COMMUNITY</text>
+<text class="m-t m-xs2" x="1264" y="731">84 HOMES, 8 ASSOCIATION CAMERAS</text>
+<text class="m-t m-xs2" x="1264" y="757">ILLUSTRATIVE. NOT A REAL PLACE.</text>
+</svg>
+<svg class="map map-p" viewBox="0 0 800 1000" role="img" aria-labelledby="map-p-title map-p-desc">
+<title id="map-p-title">Sheet 01, detail. Plan of the west half of Juniper Ridge, a fictional community.</title>
+<desc id="map-p-desc">A survey-style plan showing the gate, Larkspur Ct, Manzanita Ct and the west half of the loop road. Association cameras are marked with their fields of view. Homes with a registered resident camera are hatched. One observed sequence is drawn from the gate to Larkspur Ct, along the north side of the loop, and back out through the gate. Illustrative.</desc>
+<defs><pattern id="hatch-p" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="m-hatch" x1="0" y1="0" x2="0" y2="13" stroke-width="2.2"/></pattern><clipPath id="hatch-p-clip"><rect x="8" y="8" width="784" height="870"/></clipPath></defs>
+<g fill="none">
+<path class="m-frame" d="M8,8H792V992H8ZM8,878H792"/>
+<g clip-path="url(#hatch-p-clip)">
+<path class="m-bound" d="M499.5,215.1L499.5,26.9L649.6,26.9L649.6,215L817.6,215A174.7,174.7 0 0 1 981.5,329.3L1232,329.3L1232,358.4M1232,376.3L1232,426.7L1314.9,426.7L1314.9,576.8L992.1,576.8A174.7,174.7 0 0 1 817.6,743.7L676.5,743.7M645.1,743.7L504,743.7A174.7,174.7 0 0 1 329.3,565.6L6.7,565.6L6.7,415.5L329.3,415.5L329.3,389.8A174.7,174.7 0 0 1 499.5,215.1"/>
+<path class="m-lot" d="M504,221.8L564.5,221.8M584.6,221.8L817.6,221.8A168,168 0 0 1 985.6,389.8L985.6,389.8M985.6,398.7L985.6,491.7M985.6,511.8L985.6,569A168,168 0 0 1 817.6,737L676.5,737M645.1,737L504,737A168,168 0 0 1 336,569L336,500.6M336,480.5L336,389.8A168,168 0 0 1 504,221.8M336,422.2L13.4,422.2L13.4,558.9L336,558.9M985.6,433.4L1308.2,433.4L1308.2,570.1L985.6,570.1M506.2,221.8L506.2,33.6L642.9,33.6L642.9,221.8M504,367.4L817.6,367.4M481.6,389.8L481.6,569M504,591.4L778.4,591.4M918.4,389.8L985.6,389.8M504,289L504,221.8M631.2,289L631.2,221.8M677.8,289L677.8,221.8M724.4,289L724.4,221.8M771,289L771,221.8M817.6,289L817.6,221.8M504,669.8L504,737M551,669.8L551,737M598.1,669.8L598.1,737M723.5,669.8L723.5,737M770.6,669.8L770.6,737M817.6,669.8L817.6,737M403.2,389.8L336,389.8M403.2,435.1L336,435.1M403.2,569L336,569M918.4,398.7L985.6,398.7M918.4,445.2L985.6,445.2M918.4,569L985.6,569M416.7,339.4L358.5,305.8M453.6,302.5L420,244.3M888.9,318.5L936.4,271M904.9,619.4L963.1,653M868,656.3L901.6,714.5M453.6,656.3L420,714.5M416.7,619.4L358.5,653M504,311.4L504,367.4M548.8,311.4L548.8,367.4M593.6,311.4L593.6,367.4M638.4,311.4L638.4,367.4M683.2,311.4L683.2,367.4M728,311.4L728,367.4M772.8,311.4L772.8,367.4M817.6,311.4L817.6,367.4M504,647.4L504,591.4M558.9,647.4L558.9,591.4M613.8,647.4L613.8,591.4M668.6,647.4L668.6,591.4M723.5,647.4L723.5,591.4M778.4,647.4L778.4,591.4M425.6,389.8L481.6,389.8M425.6,434.6L481.6,434.6M425.6,479.4L481.6,479.4M425.6,524.2L481.6,524.2M425.6,569L481.6,569M114.2,480.5L114.2,422.2M151.2,480.5L151.2,422.2M188.2,480.5L188.2,422.2M225.1,480.5L225.1,422.2M262.1,480.5L262.1,422.2M299,480.5L299,422.2M114.2,500.6L114.2,558.9M151.2,500.6L151.2,558.9M188.2,500.6L188.2,558.9M225.1,500.6L225.1,558.9M262.1,500.6L262.1,558.9M299,500.6L299,558.9M1022.6,491.7L1022.6,433.4M1059.5,491.7L1059.5,433.4M1096.5,491.7L1096.5,433.4M1133.4,491.7L1133.4,433.4M1170.4,491.7L1170.4,433.4M1022.6,511.8L1022.6,570.1M1059.5,511.8L1059.5,570.1M1096.5,511.8L1096.5,570.1M1133.4,511.8L1133.4,570.1M1170.4,511.8L1170.4,570.1M1207.4,511.8L1207.4,570.1M564.5,116.5L506.2,116.5M564.5,151.6L506.2,151.6M564.5,186.7L506.2,186.7M584.6,116.5L642.9,116.5M584.6,151.6L642.9,151.6M584.6,186.7L642.9,186.7M68,501.8L13.4,533.2M68,479.4L13.4,447.9M1253.6,490.6L1308.2,459.1M1253.6,513L1308.2,544.4M563.4,72.4L540.9,33.6M585.8,72.4L608.2,33.6"/>
+<path class="m-bldg" d="M511.3,242.7L557,242.7L557,276.8L511.3,276.8ZM592.1,248.3L623.8,248.3L623.8,276.6L592.1,276.6ZM639.5,249.9L670.2,249.9L670.2,277.5L639.5,277.5ZM684.9,246.4L715.5,246.4L715.5,278.7L684.9,278.7ZM733.8,244.1L763.8,244.1L763.8,276.1L733.8,276.1ZM776.4,247.6L810.6,247.6L810.6,278.6L776.4,278.6ZM510,681.9L543.6,681.9L543.6,709L510,709ZM559,682.7L589.9,682.7L589.9,713.7L559,713.7ZM605.7,681.1L637.5,681.1L637.5,711.6L605.7,711.6ZM686,683L716.2,683L716.2,716.5L686,716.5ZM729.8,680.2L763.5,680.2L763.5,709.3L729.8,709.3ZM778.2,681.6L811.1,681.6L811.1,715.1L778.2,715.1ZM365.3,398.8L392.2,398.8L392.2,428.1L365.3,428.1ZM356.8,443.3L391.3,443.3L391.3,474.2L356.8,474.2ZM358.9,507.3L391.9,507.3L391.9,560.4L358.9,560.4ZM928.7,451.1L956.4,451.1L956.4,484.1L928.7,484.1ZM930.5,519.1L961.7,519.1L961.7,563.1L930.5,563.1ZM387.3,378.7L360.3,371.4L370.4,333.8L397.4,341ZM409.3,324L387.7,302.4L416.6,273.5L438.2,295ZM452.9,285.4L445.7,258.3L488.8,246.7L496,273.8ZM837.8,274.6L849.8,245.6L896.7,265L884.7,294ZM913.7,322.6L939.6,311.9L958.9,358.6L933,369.3ZM933,576.7L962.4,584.6L950.8,627.8L921.4,619.9ZM913.5,634.3L933.4,654.1L902.8,684.7L882.9,664.9ZM865.8,674.2L873.2,701.9L835.9,711.9L828.5,684.2ZM493.4,685.3L486.3,711.7L447.9,701.4L455,675ZM437.7,664.4L416.3,685.8L387.2,656.7L408.6,635.3ZM398.6,618.9L367.4,627.3L356.6,586.7L387.7,578.4ZM511.4,325.5L543.1,325.5L543.1,353.6L511.4,353.6ZM556.2,324.8L587.6,324.8L587.6,353.1L556.2,353.1ZM601.2,325.4L632.8,325.4L632.8,356.8L601.2,356.8ZM645.7,321.6L676.3,321.6L676.3,349.3L645.7,349.3ZM690.9,322.6L722.3,322.6L722.3,354L690.9,354ZM736.2,322.2L766,322.2L766,351.4L736.2,351.4ZM779.6,323.9L811.8,323.9L811.8,352.6L779.6,352.6ZM512.3,604.1L552.1,604.1L552.1,633.2L512.3,633.2ZM564.4,606.3L606.9,606.3L606.9,635.3L564.4,635.3ZM619.3,604.9L661.1,604.9L661.1,634.7L619.3,634.7ZM674.8,601.5L715.7,601.5L715.7,632.9L674.8,632.9ZM731.6,605.3L771,605.3L771,636.7L731.6,636.7ZM438.8,394.9L470.2,394.9L470.2,427.3L438.8,427.3ZM437.8,441.8L469.2,441.8L469.2,474.2L437.8,474.2ZM436,486.8L467.4,486.8L467.4,517.8L436,517.8ZM439,532.1L470.3,532.1L470.3,561.3L439,561.3ZM122.6,435.2L143.7,435.2L143.7,468.8L122.6,468.8ZM159.8,434.9L180.4,434.9L180.4,468.5L159.8,468.5ZM196.9,436.2L217.7,436.2L217.7,467.6L196.9,467.6ZM270.8,433.5L291,433.5L291,467.1L270.8,467.1ZM306.6,437L327.9,437L327.9,468.4L306.6,468.4ZM121.3,510.9L145.6,510.9L145.6,543.6L121.3,543.6ZM195.7,511.9L217.6,511.9L217.6,545.5L195.7,545.5ZM230.9,511.6L254.2,511.6L254.2,543.8L230.9,543.8ZM269.5,512.7L290.1,512.7L290.1,544.8L269.5,544.8ZM306.8,511.6L330,511.6L330,543.7L306.8,543.7ZM1029.8,451.6L1051.8,451.6L1051.8,481L1029.8,481ZM1067.5,444.9L1088.4,444.9L1088.4,478.4L1067.5,478.4ZM1104.3,451.4L1127.7,451.4L1127.7,479.6L1104.3,479.6ZM1177.3,443.7L1200.5,443.7L1200.5,477.2L1177.3,477.2ZM991.8,525.8L1016.1,525.8L1016.1,553L991.8,553ZM1103.4,522.6L1124.4,522.6L1124.4,551.3L1103.4,551.3ZM1140,524.7L1161.8,524.7L1161.8,555.1L1140,555.1ZM1178.7,525L1199.7,525L1199.7,558.6L1178.7,558.6ZM526.1,123L554.4,123L554.4,143.7L526.1,143.7ZM520.7,194L551.6,194L551.6,213.7L520.7,213.7ZM598.8,124.1L631.9,124.1L631.9,145.1L598.8,145.1ZM595.3,158.9L627.8,158.9L627.8,177.5L595.3,177.5ZM51.2,441.6L82.4,429L89.9,447.7L58.8,460.3ZM58.8,520.8L89.9,533.4L82.4,552.1L51.2,539.5ZM1273.4,481.6L1295.8,481.6L1295.8,521.9L1273.4,521.9ZM1239.2,440.2L1270.4,452.8L1262.8,471.5L1231.7,458.9ZM1231.7,544.6L1262.8,532L1270.4,550.7L1239.2,563.3ZM554.4,40.3L594.7,40.3L594.7,58.2L554.4,58.2ZM519.7,63.8L539.8,63.8L539.8,97.4L519.7,97.4ZM609.3,63.8L629.4,63.8L629.4,97.4L609.3,97.4Z"/>
+<path class="m-bldg m-reg" fill="url(#hatch-p)" d="M931.9,404.7L966.3,404.7L966.3,437.4L931.9,437.4ZM232.3,438.4L254.4,438.4L254.4,470L232.3,470ZM158.7,513.8L181.1,513.8L181.1,542.5L158.7,542.5ZM993.4,444.1L1014.4,444.1L1014.4,477.7L993.4,477.7ZM1139.6,448.7L1163.3,448.7L1163.3,478.8L1139.6,478.8ZM1029.3,523.3L1050.7,523.3L1050.7,554.7L1029.3,554.7ZM1066.4,524L1090.9,524L1090.9,551.9L1066.4,551.9ZM524.9,159.3L553.2,159.3L553.2,178.8L524.9,178.8ZM596.4,194.1L630,194.1L630,214.1L596.4,214.1ZM25.8,470.4L48.2,470.4L48.2,510.7L25.8,510.7Z"/>
+<path class="m-foot" d="M918.4,394.2L985.6,394.2L1064,389.8L1142.4,376.3L1232,367.4L1276.8,347.2L1317.1,320.3M1207.4,491.7L1207.4,371.8"/>
+<path class="m-centre" d="M-33.6,814.2L1317.1,814.2"/>
+<path class="m-road" d="M-33.6,799.7L636.2,799.7A9,9 0 0 0 645.1,790.7L645.1,678.7A9,9 0 0 0 636.2,669.8L504,669.8A100.8,100.8 0 0 1 403.2,569L403.2,509.6A9,9 0 0 0 394.2,500.6L107.4,500.6A22.4,22.4 0 1 1 107.4,480.5L394.2,480.5A9,9 0 0 0 403.2,471.5L403.2,389.8A100.8,100.8 0 0 1 504,289L555.5,289A9,9 0 0 0 564.5,280L564.5,111.8A22.4,22.4 0 1 1 584.6,111.8L584.6,280A9,9 0 0 0 593.6,289L817.6,289A100.8,100.8 0 0 1 918.4,389.8L918.4,482.7A9,9 0 0 0 927.4,491.7L1214.2,491.7A22.4,22.4 0 1 1 1214.2,511.8L927.4,511.8A9,9 0 0 0 918.4,520.8L918.4,569A100.8,100.8 0 0 1 817.6,669.8L685.4,669.8A9,9 0 0 0 676.5,678.7L676.5,790.7A9,9 0 0 0 685.4,799.7L1317.1,799.7M504,311.4L817.6,311.4A78.4,78.4 0 0 1 896,389.8L896,461.4L849,461.4L849,479.4L896,479.4L896,569A78.4,78.4 0 0 1 817.6,647.4L504,647.4A78.4,78.4 0 0 1 425.6,569L425.6,389.8A78.4,78.4 0 0 1 504,311.4ZM-33.6,828.8L1317.1,828.8"/>
+<path class="m-road" d="M658.6,714.6L663,714.6L663,781.8L658.6,781.8ZM645.1,763.8L658.6,763.8M663,763.8L676.5,763.8M749.3,441.3L837.8,441.3L837.8,501.8L749.3,501.8ZM658.6,450.2L722.4,450.2L722.4,495L658.6,495ZM823.2,612.6L845.6,612.6L845.6,623.8L823.2,623.8ZM855.7,479.4L855.7,495M866.9,479.4L866.9,495M878.1,479.4L878.1,495M889.3,479.4L889.3,495"/>
+<path class="m-ink" d="M1232,359.5L1232,375.2"/>
+<path class="m-fov" d="M678.7,784L693.3,824A42.6,42.6 0 0 1 657.4,820.9ZM642.9,707.8L686.1,759.3A67.2,67.2 0 0 1 638.2,774.9ZM427.8,490.6L347.2,539A94.1,94.1 0 0 1 347.2,442.1ZM749.3,286.7L618.3,317A134.4,134.4 0 0 1 623.8,238.6ZM710.1,672L807.1,616A112,112 0 0 1 820.4,691.4ZM865.8,595.8L850.4,637.9A44.8,44.8 0 0 1 821,594.3ZM1160.3,360.6L1231,339A73.9,73.9 0 0 1 1225,396.5Z"/>
+<path class="m-fov m-off" d="M840,497.3L885.3,464.4A56,56 0 0 1 885.3,530.2Z"/>
+<path class="m-seq" d="M797.4,807.5L675.4,807.5A9,9 0 0 1 666.4,798.6L666.4,661.9A9,9 0 0 0 657.4,653L504,653A84,84 0 0 1 420,569L420,493.9A9,9 0 0 0 411,485L383,485M367.4,496.2L411,496.2A9,9 0 0 0 420,487.2L420,389.8A84,84 0 0 1 504,305.8L672,305.8M408.8,478.2L408.8,569A95.2,95.2 0 0 0 504,664.2L646.2,664.2A9,9 0 0 1 655.2,673.1L655.2,798.6A9,9 0 0 1 646.2,807.5L544.3,807.5M758.2,801.4L750.4,807.5L758.2,813.7M597,801.4L589.1,807.5L597,813.7"/>
+<path class="m-seq m-gap" d="M383,485L99.6,485A13.4,13.4 0 1 0 99.6,496.2L367.4,496.2M672,305.8A5.6,5.6 0 0 0 672,294.6L504,294.6A95.2,95.2 0 0 0 408.8,389.8L408.8,478.2"/>
+<rect class="m-sight" x="658.9" y="781" width="15" height="15"/>
+<rect class="m-sight" x="375.5" y="477.5" width="15" height="15"/>
+<rect class="m-sight" x="359.9" y="488.7" width="15" height="15"/>
+<rect class="m-sight" x="664.5" y="298.3" width="15" height="15"/>
+<rect class="m-sight" x="401.3" y="470.7" width="15" height="15"/>
+<rect class="m-sight" x="647.7" y="722.7" width="15" height="15"/>
+<rect class="m-cam" x="667.7" y="773" width="22" height="22"/>
+<rect class="m-cam" x="631.9" y="696.8" width="22" height="22"/>
+<rect class="m-cam" x="416.8" y="479.6" width="22" height="22"/>
+<rect class="m-cam" x="738.3" y="275.7" width="22" height="22"/>
+<rect class="m-cam" x="699.1" y="661" width="22" height="22"/>
+<rect class="m-cam" x="854.8" y="584.8" width="22" height="22"/>
+<rect class="m-cam" x="1149.3" y="349.6" width="22" height="22"/>
+<rect class="m-cam" x="829" y="486.3" width="22" height="22"/>
+<path class="m-cam" d="M823.5,513.8L856.5,480.8"/>
+</g></g>
+<text class="m-t m-halo" x="698.7" y="793">C-01</text>
+<text class="m-t m-halo" x="622.9" y="716.8" text-anchor="end">C-02</text>
+<text class="m-t m-halo" x="447.8" y="524.6">C-03</text>
+<text class="m-t m-halo" x="731.3" y="266.7" text-anchor="end">C-04</text>
+<text class="m-t m-halo" x="710.1" y="712" text-anchor="middle">C-05</text>
+<text class="m-t m-s" x="13.4" y="407.7">LARKSPUR CT</text>
+<text class="m-t m-s" x="47" y="821">ALDER RD</text>
+<text class="m-t m-c" x="30" y="918" xml:space="preserve">DAYBOOK   SHEET 01, DETAIL</text>
+<text class="m-t" x="30" y="948">JUNIPER RIDGE, SAMPLE COMMUNITY</text>
+<text class="m-t" x="30" y="978">ILLUSTRATIVE. NOT A REAL PLACE.</text>
+<g fill="none"><path class="m-ink" d="M752,972V902M742,922L752,902L762,922"/></g>
+<text class="m-t m-c" x="722" y="978" text-anchor="middle">N</text>
+</svg>
+      <ol class="mapkey" aria-label="The observed sequence and the key to the drawing">
+        <li><span class="data">2:07 AM</span><span>C-01, gate in. A vehicle enters.</span></li>
+        <li><span class="data">2:08 and 2:16 AM</span><span>C-03, Larkspur Ct entrance. It turns into the court and comes out again. Possible associations, 0.86 and 0.82.</span></li>
+        <li><span class="data">2:17 AM</span><span>C-04, loop north. It passes, heading east. Possible association, 0.90.</span></li>
+        <li><span class="data">2:25 AM</span><span>C-03 again. It stops at the curb for 4 minutes. Weaker link, 0.58: not on any camera for 7 min 46 s.</span></li>
+        <li><span class="data">2:31 AM</span><span>C-02, gate out. The vehicle exits. Possible association, 0.84.</span></li>
+        <li><span class="data">Key</span><span>Outlined squares are association cameras. Hatched homes have a registered resident camera, used for clips by request only. Dashed lines are gaps with no camera.</span></li>
+      </ol>
+      <figcaption class="figure__cap"><span class="label">Fig. 01</span><span>Sheet 01. Coverage of eight association cameras and one observed sequence at Juniper Ridge, a fictional community of 84 homes. Illustrative.</span></figcaption>
+    </figure>
+
+    <ul class="facts">
+      <li>Runs on ordinary video cameras the association already owns.</li>
+      <li>No license plate reading. No face recognition. No audio.</li>
+      <li>14-day pilot, $2,500, refunded if written success criteria are not met.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 02 The morning summary (ink band) -->
+<section class="section band band--ink" id="report" aria-labelledby="report-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">01 / The morning summary</p>
+        <div class="main">
+          <h2 id="report-h">What was observed, where, and when.</h2>
+          <p class="lead">Daybook reports by exception. A summary arrives the next morning only when there is something for the reviewer to look at.</p>
+          <p>On other mornings nothing is sent. Once a week the reviewer gets one summary covering camera health and counts. No daily noise.</p>
+        </div>
+      </div>
+
+      <div class="row fig-row">
+        <figure class="figure">
+          <div class="report">
+            <div class="report__head">
+              <span class="wordmark">Daybook</span>
+              <span class="label">Sample. Simulated community and footage.</span>
+            </div>
+            <div class="report__top">
+              <h3>Morning summary</h3>
+              <p class="data">Juniper Ridge &middot; 84 homes &middot; 8 association cameras</p>
+              <p class="report__sum">4 items for review &middot; 231 routine events filtered out</p>
+            </div>
+
+            <div class="item item--open">
+              <div class="item__head">
+                <span class="item__ref">A</span>
+                <div>
+                  <p class="item__time">2:07 AM to 2:31 AM</p>
+                  <h4>A vehicle was observed on four association cameras</h4>
+                </div>
+                <div class="item__body">
+                  <p class="status">Needs review</p>
+                  <p>A dark sedan entered at the gate at 2:07 AM, was observed on four association cameras over 24 minutes, including three sightings at the Larkspur Ct entrance and a four-minute stop, and exited at 2:31 AM.</p>
+                </div>
+              </div>
+
+              <div class="detail">
+                <div class="d1">
+                  <p class="detail__h"><i class="co">1</i><span class="label">Timeline</span></p>
+                  <ol class="tl">
+                    <li><time>2:07 AM</time><span><span class="cam">Gate inbound</span>Stops at the gate. The arm lifts and it drives in.</span></li>
+                    <li><time>2:08 AM</time><span><span class="cam">Larkspur Ct entrance</span>Turns into Larkspur Ct.<span class="assoc">Possible association, 0.86.</span></span></li>
+                    <li><time>2:16 AM</time><span><span class="cam">Larkspur Ct entrance</span>Comes out of Larkspur Ct and turns north.<span class="assoc">Possible association, 0.82. No association camera sees inside the court.</span></span></li>
+                    <li><time>2:17 AM</time><span><span class="cam">Loop north</span>Passes, heading east.<span class="assoc">Possible association, 0.90.</span></span></li>
+                    <li><time>2:25 AM</time><span><span class="cam">Larkspur Ct entrance</span>Pulls to the curb beside the entrance and stops for 4 minutes.<span class="assoc">Weaker link, 0.58. Not on any camera for 7 min 46 s.</span></span></li>
+                    <li><time>2:31 AM</time><span><span class="cam">Gate outbound</span>Leaves through the gate.<span class="assoc">Possible association, 0.84.</span></span></li>
+                  </ol>
+                </div>
+                <div class="d2">
+                  <p class="detail__h"><i class="co">2</i><span class="label">Map</span></p>
+                  <div class="mini">
+<svg class="map map-m" viewBox="0 0 516 324" role="img" aria-label="Map of the four association cameras in item A and the possible path between the six sightings. Simulated.">
+<g fill="none">
+<path class="m-road" d="M-38.4,300L320.4,300A4.8,4.8 0 0 0 325.2,295.2L325.2,235.2A4.8,4.8 0 0 0 320.4,230.4L249.6,230.4A54,54 0 0 1 195.6,176.4L195.6,144.6A4.8,4.8 0 0 0 190.8,139.8L37.1,139.8A12,12 0 1 1 37.1,129L190.8,129A4.8,4.8 0 0 0 195.6,124.2L195.6,80.4A54,54 0 0 1 249.6,26.4L277.2,26.4A4.8,4.8 0 0 0 282,21.6L282,-68.5A12,12 0 1 1 292.8,-68.5L292.8,21.6A4.8,4.8 0 0 0 297.6,26.4L417.6,26.4A54,54 0 0 1 471.6,80.4L471.6,130.2A4.8,4.8 0 0 0 476.4,135L630.1,135A12,12 0 1 1 630.1,145.8L476.4,145.8A4.8,4.8 0 0 0 471.6,150.6L471.6,176.4A54,54 0 0 1 417.6,230.4L346.8,230.4A4.8,4.8 0 0 0 342,235.2L342,295.2A4.8,4.8 0 0 0 346.8,300L685.2,300M249.6,38.4L417.6,38.4A42,42 0 0 1 459.6,80.4L459.6,118.8L434.4,118.8L434.4,128.4L459.6,128.4L459.6,176.4A42,42 0 0 1 417.6,218.4L249.6,218.4A42,42 0 0 1 207.6,176.4L207.6,80.4A42,42 0 0 1 249.6,38.4ZM-38.4,315.6L685.2,315.6"/>
+<path class="m-road" d="M332.4,254.4L334.8,254.4L334.8,290.4L332.4,290.4ZM381,108L428.4,108L428.4,140.4L381,140.4Z"/>
+<path class="m-seq" d="M406.8,304.2L341.4,304.2A4.8,4.8 0 0 1 336.6,299.4L336.6,226.2A4.8,4.8 0 0 0 331.8,221.4L249.6,221.4A45,45 0 0 1 204.6,176.4L204.6,136.2A4.8,4.8 0 0 0 199.8,131.4L184.8,131.4M176.4,137.4L199.8,137.4A4.8,4.8 0 0 0 204.6,132.6L204.6,80.4A45,45 0 0 1 249.6,35.4L339.6,35.4M198.6,127.8L198.6,176.4A51,51 0 0 0 249.6,227.4L325.8,227.4A4.8,4.8 0 0 1 330.6,232.2L330.6,299.4A4.8,4.8 0 0 1 325.8,304.2L271.2,304.2M385.8,300.9L381.6,304.2L385.8,307.5M299.4,300.9L295.2,304.2L299.4,307.5"/>
+<path class="m-seq m-gap" d="M184.8,131.4L32.9,131.4A7.2,7.2 0 1 0 32.9,137.4L176.4,137.4M339.6,35.4A3,3 0 0 0 339.6,29.4L249.6,29.4A51,51 0 0 0 198.6,80.4L198.6,127.8"/>
+<rect class="m-sight" x="333.1" y="290.5" width="7" height="7"/>
+<rect class="m-sight" x="181.3" y="127.9" width="7" height="7"/>
+<rect class="m-sight" x="172.9" y="133.9" width="7" height="7"/>
+<rect class="m-sight" x="336.1" y="31.9" width="7" height="7"/>
+<rect class="m-sight" x="195.1" y="124.3" width="7" height="7"/>
+<rect class="m-sight" x="327.1" y="259.3" width="7" height="7"/>
+<rect class="m-cam" x="338.2" y="286.6" width="10" height="10"/>
+<rect class="m-cam" x="319" y="245.8" width="10" height="10"/>
+<rect class="m-cam" x="203.8" y="129.4" width="10" height="10"/>
+<rect class="m-cam" x="376" y="20.2" width="10" height="10"/>
+<rect class="m-cam" x="355" y="226.6" width="10" height="10"/>
+<rect class="m-cam" x="438.4" y="185.8" width="10" height="10"/>
+<rect class="m-cam" x="596.2" y="59.8" width="10" height="10"/>
+<rect class="m-cam" x="424.6" y="133" width="10" height="10"/>
+<path class="m-cam" d="M422.1,145.5L437.1,130.5"/>
+</g>
+<text class="m-t m-halo" x="353.2" y="295.6">GATE IN</text>
+<text class="m-t m-halo" x="314" y="254.8" text-anchor="end">GATE OUT</text>
+<text class="m-t m-halo" x="194.8" y="124.4" text-anchor="end">LARKSPUR CT ENTRANCE</text>
+<text class="m-t m-halo" x="391" y="17.2">LOOP NORTH</text>
+</svg>
+                  </div>
+                </div>
+                <div class="d3">
+                  <p class="detail__h"><i class="co">3</i><span class="label">Clips</span></p>
+                  <ul class="clips">
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Gate inbound &middot; 2:07</span></li>
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Larkspur Ct &middot; 2:08</span></li>
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Larkspur Ct &middot; 2:16</span></li>
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Loop north &middot; 2:17</span></li>
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Larkspur Ct &middot; 2:25</span></li>
+                    <li class="clip"><svg aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#clip-hatch)"/></svg><span>Gate outbound &middot; 2:31</span></li>
+                  </ul>
+                  <p class="clips__note">Placeholders. No footage is shown in this sample.</p>
+                </div>
+                <div class="d4 why">
+                  <p class="detail__h"><i class="co">4</i><span class="label">Why it was surfaced</span></p>
+                  <p>One vehicle on four cameras over 24 minutes, with three sightings at one entrance. Each number is the system&rsquo;s confidence, from 0 to 1, that two clips show the same vehicle. The chain is only as strong as its weakest link: 0.58. A person checks each one.</p>
+                  <p class="label">Ordinary explanations</p>
+                  <ul class="plain">
+                    <li>A visitor looking for an address.</li>
+                    <li>A delivery or ride-share driver.</li>
+                    <li>A resident or guest waiting in the car.</li>
+                  </ul>
+                </div>
+                <div class="d5">
+                  <p class="detail__h"><i class="co">5</i><span class="label">Disposition</span></p>
+                  <ul class="dispo">
+                    <li>Dismiss</li>
+                    <li>Keep on file</li>
+                    <li>Request resident clips</li>
+                    <li>Open an incident record</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="item__head">
+                <span class="item__ref">B</span>
+                <div>
+                  <p class="item__time">3:42 AM</p>
+                  <h4>A person on foot was observed near two parked vehicles on Sorrel Ct</h4>
+                </div>
+                <div class="item__body">
+                  <p>Clips contributed by two residents on request. Separate sightings on the path entrance and loop south cameras. The system does not link people across cameras.</p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="item__head">
+                <span class="item__ref">C</span>
+                <div>
+                  <p class="item__time">11:52 PM</p>
+                  <h4>A resident reported a package collected from a porch</h4>
+                </div>
+                <div class="item__body">
+                  <p>The resident contributed the clip.</p>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="item__head">
+                <span class="item__ref">D</span>
+                <div>
+                  <p class="item__time">1:15 AM to 4:50 AM</p>
+                  <h4>The pedestrian gate at the path entrance stayed open</h4>
+                </div>
+                <div class="item__body">
+                  <p>Open for 3 hours 35 minutes.</p>
+                </div>
+              </div>
+            </div>
+            <div class="item health">
+              <span class="item__ref" aria-hidden="true">&ndash;</span>
+              <div>
+                <h4>Camera health: 7 of 8 association cameras recording</h4>
+                <p>The clubhouse camera is offline.</p>
+              </div>
+            </div>
+            <p class="report__foot">Observations are automated and may be wrong or incomplete. Not an emergency service. In an emergency, call 911.</p>
+          </div>
+          <figcaption class="figure__cap"><span class="label">Fig. 02</span><span>A sample morning summary, built as a live page. Sample data for a fictional community.</span></figcaption>
+        </figure>
+
+        <ol class="callouts" aria-label="What each numbered part of the sample shows">
+          <li><i class="co">1</i><span><b>Timeline</b>Each sighting in order, with its camera and time.</span></li>
+          <li><i class="co">2</i><span><b>Map</b>Where the cameras are and the possible path between sightings.</span></li>
+          <li><i class="co">3</i><span><b>Clips</b>The recorded clip behind each line of the timeline.</span></li>
+          <li><i class="co">4</i><span><b>Why it was surfaced</b>The reason in plain words, with ordinary explanations listed.</span></li>
+          <li><i class="co">5</i><span><b>Disposition</b>The reviewer decides what happens next.</span></li>
+        </ol>
+      </div>
+
+      <div class="row">
+        <div class="main">
+          <p>For each item the reviewer can dismiss it, keep it on file, ask registered residents for clips, or open an incident record. When something happens, the incident timeline is assembled in minutes.</p>
+          <p><a class="link" href="demo/">View the demo <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 How it works -->
+<section class="section section--after-band" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">02 / How it works</p>
+        <div class="main">
+          <h2 id="how-h">Built on the cameras you have.</h2>
+          <p class="lead">Daybook runs on ordinary video cameras the association owns. It does not run on leased license-plate readers.</p>
+
+          <figure class="figure block">
+            <div class="schem">
+              <ul class="schem__col">
+                <li><div class="node"><span class="label">Source</span><b>Association cameras with a recorder on site</b><span>Through one small site gateway.</span></div></li>
+                <li><div class="node"><span class="label">Source</span><b>Association cameras on a cloud system</b><span>Through that system&rsquo;s own cloud API.</span></div></li>
+                <li><div class="node node--req"><span class="label">On request only</span><b>Registered resident cameras</b><span>One clip per incident, if the resident approves.</span></div></li>
+              </ul>
+              <svg class="schem__wire" viewBox="0 0 56 300" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0,50H28M0,150H56M28,50V250"/><path class="dash" d="M0,250H28"/></svg>
+              <div class="schem__drop" aria-hidden="true"></div>
+              <div class="schem__mid"><div class="node node--core"><span class="label">Review</span><b>Daybook</b><span>Recorded footage, reviewed overnight. Not viewed live.</span></div></div>
+              <svg class="schem__wire" viewBox="0 0 56 300" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0,150H28M28,50V250M28,50H56M28,150H56M28,250H56"/></svg>
+              <div class="schem__drop" aria-hidden="true"></div>
+              <ul class="schem__col">
+                <li><div class="node"><span class="label">Output</span><b>Next-morning summary</b><span>To the reviewer, when there is something to look at.</span></div></li>
+                <li><div class="node"><span class="label">Output</span><b>Incident timeline</b><span>Assembled in minutes when something happens.</span></div></li>
+                <li><div class="node"><span class="label">Output</span><b>Camera health report</b><span>Which cameras are recording.</span></div></li>
+              </ul>
+            </div>
+            <figcaption class="figure__cap"><span class="label">Fig. 03</span><span>How recorded footage reaches the reviewer. The dashed box is not a standing connection.</span></figcaption>
+          </figure>
+
+          <ol class="steps block">
+            <li><span class="data">01</span><div><b>Connect</b><p>The association&rsquo;s cameras connect through one small site gateway, or through the camera system&rsquo;s own cloud API. No new cameras are installed.</p></div></li>
+            <li><span class="data">02</span><div><b>Review</b><p>Daybook reviews the recorded footage overnight and filters out routine events. For vehicles only, it suggests possible associations between clips from association cameras, for a person to review.</p></div></li>
+            <li><span class="data">03</span><div><b>Report by exception</b><p>If there is something to look at, the reviewer your board designates gets a summary the next morning. If there is not, nothing is sent. A weekly summary covers camera health and counts.</p></div></li>
+            <li><span class="data">04</span><div><b>When something happens</b><p>An incident timeline is assembled in minutes. Registered residents can be asked for a clip from one time window. Each resident approves or declines each request.</p></div></li>
+          </ol>
+
+          <table class="table block">
+            <thead><tr><th scope="col" class="label">What the community has</th><th scope="col" class="label">How it connects</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Association cameras with a recorder on site</th><td>One small site gateway.</td></tr>
+              <tr><th scope="row">Association cameras on a cloud system</th><td>The camera system&rsquo;s own cloud API.</td></tr>
+              <tr><th scope="row">Resident cameras</th><td>No connection. A registered resident is asked for one clip per incident and approves or declines each request.</td></tr>
+              <tr><th scope="row">Leased license-plate readers</th><td>Not used. Daybook does not read license plates.</td></tr>
+            </tbody>
+          </table>
+          <p>Coverage depends on where your cameras already are. The free coverage review maps it before a pilot starts.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Privacy and limits (paper-2 band) -->
+<section class="section band band--paper2" id="privacy" aria-labelledby="privacy-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">03 / Privacy and limits</p>
+        <div class="main">
+          <h2 id="privacy-h">What it does. What it does not.</h2>
+          <p class="lead">A camera system works in a neighborhood only if the neighbors accept it. These limits are part of the product.</p>
+
+          <div class="limits block">
+            <div class="limits__col">
+              <h3>Daybook does</h3>
+              <ul>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Review recorded footage from cameras the association owns.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Send the designated reviewer a next-morning summary when there is something to look at.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Assemble an incident timeline in minutes when something happens.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Suggest possible associations between clips, for vehicles only, and state its confidence. A person reviews each one.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Ask registered residents for a clip, one incident at a time. Each resident approves or declines.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Report which cameras are recording.</span></li>
+              </ul>
+            </div>
+            <div class="limits__col">
+              <h3>Daybook does not</h3>
+              <ul>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Read license plates.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Recognize faces.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Record audio.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Link people across cameras.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Search for a particular person or car.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Hold standing access to any resident camera.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Enforce rules or parking.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Show live video. It reviews recorded footage.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Connect to a police network. The association decides if and when to hand over a record.</span></li>
+                <li><svg class="mark" aria-hidden="true" focusable="false"><use href="#i-cross"/></svg><span>Dispatch anyone. It is not an emergency service.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <table class="table block">
+            <thead><tr><th scope="col" class="label">Data handling</th><th scope="col" class="label">Rule</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Who receives the summary</th><td>A reviewer your board designates.</td></tr>
+              <tr><th scope="row">Routine clips</th><td>Deleted after 7 days.</td></tr>
+              <tr><th scope="row">Incident records</th><td>Deleted after 90 days.</td></tr>
+              <tr><th scope="row">Resident cameras</th><td>No standing access. A registered resident approves or declines each clip request.</td></tr>
+              <tr><th scope="row">Handing over a record</th><td>The association decides if and when. Daybook is not connected to any police network.</td></tr>
+            </tbody>
+          </table>
+
+          <p class="plainly block">In plain terms: Daybook reports what the cameras recorded. People decide what it means.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 The pilot -->
+<section class="section section--after-band" id="pilot" aria-labelledby="pilot-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">04 / Pilot</p>
+        <div class="main">
+          <h2 id="pilot-h">A 14-day pilot with written criteria.</h2>
+          <p class="lead">Daybook is a pilot program from a new Bay Area company. There are no customers yet. The whole offer is in this table.</p>
+
+          <table class="table block">
+            <thead><tr><th scope="col" class="label">Term</th><th scope="col" class="label">Detail</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Who it is for</th><td>Bay Area community associations with ordinary video cameras already installed.</td></tr>
+              <tr><th scope="row">First step</th><td>A free camera coverage review. You share your camera inventory. You get back a one-page coverage and health report.</td></tr>
+              <tr><th scope="row">Length</th><td>14 days.</td></tr>
+              <tr><th scope="row">Price</th><td>$2,500, credited toward a one-year agreement.</td></tr>
+              <tr><th scope="row">After the pilot</th><td>Expected annual price for communities under 150 homes: $6,000 to $10,000, confirmed in writing after the pilot.</td></tr>
+              <tr><th scope="row">Success criteria</th><td>Agreed in writing before the pilot starts. If they are not met, the $2,500 is refunded.</td></tr>
+              <tr><th scope="row">What you receive</th><td>A next-morning summary when there is something to look at, a weekly summary of camera health and counts, and an incident timeline when something happens.</td></tr>
+              <tr><th scope="row">Status</th><td>Pilot program. The online demo uses a simulated community and simulated footage.</td></tr>
+            </tbody>
+          </table>
+
+          <div class="block">
+            <p class="label">A good fit</p>
+            <ul class="dash">
+              <li>Cameras already at entrances or common areas.</li>
+              <li>A board or manager able to approve a pilot.</li>
+              <li>A recent incident, or a camera or patrol decision coming up.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" id="tested">
+        <p class="label side">Test record</p>
+        <div class="main">
+          <h3>What has been tested, and what has not.</h3>
+          <p>One part of Daybook has been run outside a demonstration: the engine that suggests two clips may show the same vehicle. This is the whole record.</p>
+          <div class="numerals block">
+            <div><p class="numeral">933</p><p>multi-camera vehicle journeys assembled</p></div>
+            <div><p class="numeral">0</p><p>license plates read</p></div>
+          </div>
+          <table class="table block">
+            <thead><tr><th scope="col" class="label">Condition</th><th scope="col" class="label">Record</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Cameras</th><td>Six public traffic cameras along 7.1 km of bridge.</td></tr>
+              <tr><th scope="row">Footage</th><td>640 &times; 480 video. 40 minutes. Daytime.</td></tr>
+              <tr><th scope="row">Result</th><td>933 multi-camera vehicle journeys assembled, with no license plates read.</td></tr>
+              <tr><th scope="row">How it was checked</th><td>A sample of the links was checked by an automated vision-model judge. It was not a human panel.</td></tr>
+              <tr><th scope="row">Not yet tested</th><td>A residential deployment. Night footage.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Questions -->
+<section class="section" id="questions" aria-labelledby="questions-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">05 / Questions</p>
+        <div class="main">
+          <h2 id="questions-h">Questions boards ask.</h2>
+          <dl class="qa block">
+            <div><dt><h3>Do residents have to take part?</h3></dt><dd><p>No. Daybook runs on cameras the association owns. A resident who has a camera can register it. Registered residents approve or decline each clip request, and Daybook holds no standing access to any resident camera.</p></dd></div>
+            <div><dt><h3>Will we get a report every day?</h3></dt><dd><p>No. A summary arrives only on mornings when there is something for the reviewer to look at. Otherwise the reviewer gets one weekly summary covering camera health and counts.</p></dd></div>
+            <div><dt><h3>Can the board view live video?</h3></dt><dd><p>No. Daybook reviews recorded footage. It does not show live video.</p></dd></div>
+            <div><dt><h3>Is this face recognition?</h3></dt><dd><p>No. Daybook does not recognize faces and does not link people across cameras. It suggests possible associations for vehicles only, and it does not read license plates.</p></dd></div>
+            <div><dt><h3>Do you share footage with police?</h3></dt><dd><p>No. Daybook is not connected to any police network. The association decides if and when to hand over a record.</p></dd></div>
+            <div><dt><h3>What if our cameras are old?</h3></dt><dd><p>The free coverage review answers that before anything is paid. You share your camera inventory and get back a one-page coverage and health report. Daybook runs on ordinary video cameras the association owns. It does not run on leased license-plate readers.</p></dd></div>
+            <div><dt><h3>Does this replace our patrol?</h3></dt><dd><p>No. Daybook reviews recorded footage. It does not dispatch anyone and it is not an emergency service. In an emergency, call 911.</p></dd></div>
+            <div><dt><h3>Who is behind this?</h3></dt><dd><p>A new Bay Area company. Daybook is a pilot program with no customers yet, and the online demo uses a simulated community and simulated footage. The one technical test run so far is set out in full above.</p><p><a class="link" href="#tested">See the test record <span aria-hidden="true">&rarr;</span></a></p></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Request a pilot -->
+<section class="section" id="request" aria-labelledby="request-h">
+  <div class="wrap">
+    <div class="section__in">
+      <div class="row">
+        <p class="label side">06 / Request a pilot</p>
+        <div class="main">
+          <h2 id="request-h">Request a pilot.</h2>
+          <p class="lead">Every request starts with the free camera coverage review. Sending this form is not a payment or a commitment.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <ol class="next side" aria-label="What happens after you send the form">
+          <li><span class="data">01</span><span>We reply within two business days.</span></li>
+          <li><span class="data">02</span><span>You share your camera inventory. We send back a one-page coverage and health report, free.</span></li>
+          <li><span class="data">03</span><span>If it fits, a written 14-day pilot with success criteria for your board.</span></li>
+        </ol>
+        <div class="main">
+          <div class="formbox">
+            <form class="form" id="pilot-form" method="POST" action="https://docs.google.com/forms/d/e/1FAIpQLSc1MWBdZIoWQNT6lK7c1kgMtMaXbmhBx63XPhW1LWV-FC7vRg/formResponse" target="daybook-response" accept-charset="UTF-8">
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">01</span>
+                <label for="f-name">Your name</label>
+                <input class="input" id="f-name" name="entry.365806403" type="text" autocomplete="name" required>
+                <p class="error" id="f-name-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">02</span>
+                <label for="f-email">Email</label>
+                <input class="input" id="f-email" name="entry.1217771038" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required>
+                <p class="error" id="f-email-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">03</span>
+                <label for="f-role">Your role</label>
+                <div class="select">
+                  <select class="input" id="f-role" name="entry.1196955820" required>
+                    <option value="">Select one</option>
+                    <option>Board member</option>
+                    <option>Community manager</option>
+                    <option>Resident</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <p class="error" id="f-role-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">04</span>
+                <label for="f-community">Community name and city</label>
+                <input class="input" id="f-community" name="entry.1158405135" type="text" autocomplete="off" aria-describedby="f-community-help" data-help="f-community-help" required>
+                <p class="help" id="f-community-help">Bay Area communities first.</p>
+                <p class="error" id="f-community-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">05</span>
+                <label for="f-homes">Number of homes</label>
+                <input class="input" id="f-homes" name="entry.103734294" type="text" autocomplete="off" aria-describedby="f-homes-help" data-help="f-homes-help" required>
+                <p class="help" id="f-homes-help">An estimate is fine.</p>
+                <p class="error" id="f-homes-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">06</span>
+                <label for="f-cameras">Cameras and services the community has today</label>
+                <input class="input" id="f-cameras" name="entry.2133482668" type="text" autocomplete="off" aria-describedby="f-cameras-help" data-help="f-cameras-help" required>
+                <p class="help" id="f-cameras-help">For example: 8 cameras with a recorder, a gate, a patrol contract. &ldquo;Not sure&rdquo; is fine.</p>
+                <p class="error" id="f-cameras-error" hidden></p>
+              </div>
+              <div class="field">
+                <span class="field__n data" aria-hidden="true">07</span>
+                <label for="f-why">What prompted your interest (optional)</label>
+                <textarea class="input" id="f-why" name="entry.535705375" rows="3"></textarea>
+              </div>
+              <input type="hidden" id="f-source" name="entry.44223632" value="landing">
+              <div class="trap" aria-hidden="true">
+                <label for="f-website">Leave this field empty</label>
+                <input id="f-website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <p class="error" id="form-error" role="alert" hidden></p>
+              <button class="btn" type="submit"><span class="btn__text">Request a pilot</span> <span aria-hidden="true">&rarr;</span></button>
+            </form>
+
+            <div class="done" id="pilot-done" tabindex="-1" hidden>
+              <h3>Request received.</h3>
+              <p>We reply within two business days.</p>
+              <p class="small">You have not been charged and have not agreed to anything. Your details are used only to reply to this request.</p>
+            </div>
+
+            <div class="form__after">
+              <p class="small" id="form-note">We reply within two business days. Your details are used only to reply to this request. The form is sent through Google Forms.</p>
+              <p class="small"><a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLSc1MWBdZIoWQNT6lK7c1kgMtMaXbmhBx63XPhW1LWV-FC7vRg/viewform" rel="noopener">or open the request form directly</a></p>
+              <p class="small sink-note">The confirmation from Google Forms appears in the frame below after you send.</p>
+              <iframe class="sink" id="daybook-response" name="daybook-response" title="Response from the request form" tabindex="-1"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 08 Footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand"><span class="wordmark">Daybook</span></div>
+      <div class="footer__lines">
+        <p>Camera review and incident reporting for community associations.</p>
+        <p class="small">A tool for reviewing recorded footage. Cameras are not watched live. Not an emergency service &mdash; call 911 in an emergency.</p>
+        <p class="small">Daybook is a pilot program from a new Bay Area company. There are no customers yet. The online demo uses a simulated community and simulated footage.</p>
+      </div>
+    </div>
+    <div class="footer__meta">
+      <a href="#privacy">Privacy and limits</a>
+      <a href="demo/">View the demo</a>
+      <span class="label spacer">San Francisco Bay Area</span>
+      <span class="label">2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

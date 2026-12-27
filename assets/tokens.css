@@ -1,0 +1,116 @@
+/*
+  Daybook design tokens.
+  Shared by the landing page and the product demo. Every colour used anywhere
+  must be one of these. Source: research/07_landing_design_spec.md, section 4.
+*/
+:root {
+  /* Colour: paper surfaces */
+  --paper: #F3F1EA;        /* page background */
+  --paper-2: #E8E5DB;      /* one alternating band, table head rows, caption strips */
+  --field: #FBFAF6;        /* form inputs, the surface of drawings and rendered reports */
+
+  /* Colour: ink */
+  --ink: #14181B;          /* headlines, body text, primary button, ink band, footer */
+  --ink-2: #454B50;        /* secondary text, captions */
+  --ink-3: #5C6267;        /* mono labels, drawing annotations */
+
+  /* Colour: rules */
+  --rule: #CFCBBE;         /* hairlines, lot lines */
+  --rule-strong: #7D7B72;  /* input borders, table head rule, drawing outlines */
+
+  /* Colour: signal. Three jobs only: the observed path and its sightings,
+     one "needs review" marker, form error text. */
+  --signal: #A83A0C;
+
+  /* Colour: on the ink band */
+  --band-text: #F3F1EA;
+  --band-text-2: #A9AEB1;
+  --band-text-3: #8A9095;
+  --band-rule: #30363A;
+  --band-signal: #F26A2E;
+  --ink-hover: #2A3035;
+
+  /* Type: two system stacks, no font files */
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", "Nimbus Sans", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+
+  /* Type: scale (mobile values; desktop values set below) */
+  --fs-display: clamp(2.5rem, 1.25rem + 5.5vw, 4.5rem);
+  --fs-h2: clamp(1.875rem, 1.25rem + 2.2vw, 2.75rem);
+  --fs-h3: 1.25rem;
+  --fs-lead: 1.1875rem;
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.75rem;
+  --fs-data: 0.9375rem;
+  --fs-numeral: 3.5rem;
+
+  --lh-display: 1.05;
+  --lh-h2: 1.1;
+  --lh-h3: 1.2;
+  --lh-lead: 1.4;
+  --lh-body: 1.55;
+  --lh-small: 1.5;
+  --lh-label: 1.3;
+
+  --ls-display: -0.035em;
+  --ls-h2: -0.025em;
+  --ls-h3: -0.01em;
+  --ls-lead: -0.01em;
+  --ls-label: 0.08em;
+  --ls-wordmark: 0.06em;
+  --ls-numeral: -0.04em;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+
+  /* Spacing: the only values allowed for margin, padding and gap */
+  --s-4: 4px;
+  --s-8: 8px;
+  --s-12: 12px;
+  --s-16: 16px;
+  --s-24: 24px;
+  --s-32: 32px;
+  --s-48: 48px;
+  --s-64: 64px;
+  --s-96: 96px;
+  --s-128: 128px;
+
+  /* Grid */
+  --content-max: 1280px;
+  --margin: 20px;
+  --gutter: 16px;
+  --section: 64px;
+
+  /* Shape and motion */
+  --radius: 2px;           /* buttons and inputs only; everything else is square */
+  --ease: 120ms linear;    /* colour changes only */
+
+  /* Component sizes */
+  --nav-h: 56px;
+  --control-h: 48px;
+  --input-h: 52px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --margin: 32px;
+    --gutter: 24px;
+    --section: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --margin: 48px;
+    --section: 128px;
+    --nav-h: 64px;
+    --fs-h3: 1.5rem;
+    --fs-lead: 1.375rem;
+    --fs-body: 1.125rem;
+    --fs-label: 0.8125rem;
+    --fs-data: 1rem;
+    --fs-numeral: 6rem;
+    --lh-display: 1;
+  }
+}

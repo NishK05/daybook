@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Interactive product demo with a simulated community and simulated footage.">
+<title>Product demo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314181B'/%3E%3Crect x='10' y='10' width='12' height='12' fill='none' stroke='%23F3F1EA' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"></header>
+<div class="ribbon" role="note"><p class="wrap label">Demo / simulated community and footage</p></div>
+<div class="context" id="ctx"></div>
+<main id="main" class="wrap" tabindex="-1">
+  <noscript><p class="boot">This demo needs JavaScript to run.</p></noscript>
+  <p class="boot" id="boot" hidden>This demo has to be opened through a web server (any static host works), not directly from a file. From the <code>site</code> folder, run <code>python3 -m http.server</code> and open <code>http://localhost:8000/demo/</code>.</p>
+</main>
+<footer class="foot" id="foot"></footer>
+<nav class="tabs" id="tabs" aria-label="Screens"></nav>
+<dialog id="dlg"></dialog>
+<div id="toast" class="visually-hidden" role="status" aria-live="polite"></div>
+<script>if (location.protocol === 'file:') document.getElementById('boot').hidden = false;</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
